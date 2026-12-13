@@ -1,0 +1,13 @@
+{
+  "folders": [
+    {
+      "name": ".github",
+      "path": "../Downloads/DSA-Daily-github/.github",
+    },
+    {
+      "name": "DSA-Daily",
+      "path": ".",
+    },
+  ],
+  "settings": {},
+}
