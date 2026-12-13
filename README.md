@@ -2,21 +2,300 @@
 A collection of LeetCode questions to ace the coding interview!
 
 <!---LeetCode Topics Start-->
+<!-- PROGRESS:START -->
+## 📊 Progress
+
+**Total solved: 2** &nbsp;|&nbsp; 🟢 Easy 0 &nbsp; 🟡 Medium 1 &nbsp; 🔴 Hard 1
+
+**Core sheet: 0/150**
+
+| # | Topic | Solved | Progress |
+| --- | --- | --- | --- |
+| 1 | [Arrays & Hashing](./01-Arrays-and-Hashing) | 0/9 | `░░░░░░░░░░` |
+| 2 | [Two Pointers](./02-Two-Pointers) | 0/5 | `░░░░░░░░░░` |
+| 3 | [Sliding Window](./03-Sliding-Window) | 0/6 | `░░░░░░░░░░` |
+| 4 | [Stack](./04-Stack) | 0/7 | `░░░░░░░░░░` |
+| 5 | [Binary Search](./05-Binary-Search) | 0/7 | `░░░░░░░░░░` |
+| 6 | [Linked List](./06-Linked-List) | 0/11 | `░░░░░░░░░░` |
+| 7 | [Trees](./07-Trees) | 0/15 | `░░░░░░░░░░` |
+| 8 | [Tries](./08-Tries) | 0/3 | `░░░░░░░░░░` |
+| 9 | [Heap / Priority Queue](./09-Heap-Priority-Queue) | 0/7 | `░░░░░░░░░░` |
+| 10 | [Backtracking](./10-Backtracking) | 0/9 | `░░░░░░░░░░` |
+| 11 | [Graphs](./11-Graphs) | 0/13 | `░░░░░░░░░░` |
+| 12 | [Advanced Graphs](./12-Advanced-Graphs) | 0/6 | `░░░░░░░░░░` |
+| 13 | [1-D Dynamic Programming](./13-1D-Dynamic-Programming) | 0/12 (+1 extra) | `░░░░░░░░░░` |
+| 14 | [2-D Dynamic Programming](./14-2D-Dynamic-Programming) | 0/11 | `░░░░░░░░░░` |
+| 15 | [Greedy](./15-Greedy) | 0/8 | `░░░░░░░░░░` |
+| 16 | [Intervals](./16-Intervals) | 0/6 | `░░░░░░░░░░` |
+| 17 | [Math & Geometry](./17-Math-and-Geometry) | 0/8 | `░░░░░░░░░░` |
+| 18 | [Bit Manipulation](./18-Bit-Manipulation) | 0/7 (+1 extra) | `░░░░░░░░░░` |
+
+✅ solved &nbsp; ⬜ not yet &nbsp; ⭐ extra problem (outside the core sheet)
+
+<details><summary><b>Full sheet</b></summary>
+
+### Arrays & Hashing — 0/9
+
+| | Problem | Difficulty |
+| --- | --- | --- |
+| ⬜ | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | |
+| ⬜ | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | |
+| ⬜ | [Two Sum](https://leetcode.com/problems/two-sum/) | |
+| ⬜ | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | |
+| ⬜ | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | |
+| ⬜ | [Encode And Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) | |
+| ⬜ | [Product Of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | |
+| ⬜ | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | |
+| ⬜ | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | |
+
+### Two Pointers — 0/5
+
+| | Problem | Difficulty |
+| --- | --- | --- |
+| ⬜ | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | |
+| ⬜ | [Two Sum Ii Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | |
+| ⬜ | [3sum](https://leetcode.com/problems/3sum/) | |
+| ⬜ | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | |
+| ⬜ | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | |
+
+### Sliding Window — 0/6
+
+| | Problem | Difficulty |
+| --- | --- | --- |
+| ⬜ | [Best Time To Buy And Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | |
+| ⬜ | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | |
+| ⬜ | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | |
+| ⬜ | [Permutation In String](https://leetcode.com/problems/permutation-in-string/) | |
+| ⬜ | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | |
+| ⬜ | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | |
+
+### Stack — 0/7
+
+| | Problem | Difficulty |
+| --- | --- | --- |
+| ⬜ | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | |
+| ⬜ | [Min Stack](https://leetcode.com/problems/min-stack/) | |
+| ⬜ | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | |
+| ⬜ | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | |
+| ⬜ | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | |
+| ⬜ | [Car Fleet](https://leetcode.com/problems/car-fleet/) | |
+| ⬜ | [Largest Rectangle In Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | |
+
+### Binary Search — 0/7
+
+| | Problem | Difficulty |
+| --- | --- | --- |
+| ⬜ | [Binary Search](https://leetcode.com/problems/binary-search/) | |
+| ⬜ | [Search A 2d Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | |
+| ⬜ | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | |
+| ⬜ | [Find Minimum In Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | |
+| ⬜ | [Search In Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | |
+| ⬜ | [Time Based Key Value Store](https://leetcode.com/problems/time-based-key-value-store/) | |
+| ⬜ | [Median Of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | |
+
+### Linked List — 0/11
+
+| | Problem | Difficulty |
+| --- | --- | --- |
+| ⬜ | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | |
+| ⬜ | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | |
+| ⬜ | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | |
+| ⬜ | [Reorder List](https://leetcode.com/problems/reorder-list/) | |
+| ⬜ | [Remove Nth Node From End Of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | |
+| ⬜ | [Copy List With Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | |
+| ⬜ | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | |
+| ⬜ | [Find The Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | |
+| ⬜ | [Lru Cache](https://leetcode.com/problems/lru-cache/) | |
+| ⬜ | [Merge K Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | |
+| ⬜ | [Reverse Nodes In K Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | |
+
+### Trees — 0/15
+
+| | Problem | Difficulty |
+| --- | --- | --- |
+| ⬜ | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | |
+| ⬜ | [Maximum Depth Of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | |
+| ⬜ | [Diameter Of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | |
+| ⬜ | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | |
+| ⬜ | [Same Tree](https://leetcode.com/problems/same-tree/) | |
+| ⬜ | [Subtree Of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/) | |
+| ⬜ | [Lowest Common Ancestor Of A Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | |
+| ⬜ | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | |
+| ⬜ | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | |
+| ⬜ | [Count Good Nodes In Binary Tree](https://leetcode.com/problems/count-good-nodes-in-binary-tree/) | |
+| ⬜ | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | |
+| ⬜ | [Kth Smallest Element In A Bst](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | |
+| ⬜ | [Construct Binary Tree From Preorder And Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | |
+| ⬜ | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | |
+| ⬜ | [Serialize And Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | |
+
+### Tries — 0/3
+
+| | Problem | Difficulty |
+| --- | --- | --- |
+| ⬜ | [Implement Trie Prefix Tree](https://leetcode.com/problems/implement-trie-prefix-tree/) | |
+| ⬜ | [Design Add And Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | |
+| ⬜ | [Word Search Ii](https://leetcode.com/problems/word-search-ii/) | |
+
+### Heap / Priority Queue — 0/7
+
+| | Problem | Difficulty |
+| --- | --- | --- |
+| ⬜ | [Kth Largest Element In A Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | |
+| ⬜ | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) | |
+| ⬜ | [K Closest Points To Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | |
+| ⬜ | [Kth Largest Element In An Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | |
+| ⬜ | [Task Scheduler](https://leetcode.com/problems/task-scheduler/) | |
+| ⬜ | [Design Twitter](https://leetcode.com/problems/design-twitter/) | |
+| ⬜ | [Find Median From Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) | |
+
+### Backtracking — 0/9
+
+| | Problem | Difficulty |
+| --- | --- | --- |
+| ⬜ | [Subsets](https://leetcode.com/problems/subsets/) | |
+| ⬜ | [Combination Sum](https://leetcode.com/problems/combination-sum/) | |
+| ⬜ | [Combination Sum Ii](https://leetcode.com/problems/combination-sum-ii/) | |
+| ⬜ | [Permutations](https://leetcode.com/problems/permutations/) | |
+| ⬜ | [Subsets Ii](https://leetcode.com/problems/subsets-ii/) | |
+| ⬜ | [Word Search](https://leetcode.com/problems/word-search/) | |
+| ⬜ | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) | |
+| ⬜ | [Letter Combinations Of A Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | |
+| ⬜ | [N Queens](https://leetcode.com/problems/n-queens/) | |
+
+### Graphs — 0/13
+
+| | Problem | Difficulty |
+| --- | --- | --- |
+| ⬜ | [Number Of Islands](https://leetcode.com/problems/number-of-islands/) | |
+| ⬜ | [Max Area Of Island](https://leetcode.com/problems/max-area-of-island/) | |
+| ⬜ | [Clone Graph](https://leetcode.com/problems/clone-graph/) | |
+| ⬜ | [Walls And Gates](https://leetcode.com/problems/walls-and-gates/) | |
+| ⬜ | [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | |
+| ⬜ | [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | |
+| ⬜ | [Surrounded Regions](https://leetcode.com/problems/surrounded-regions/) | |
+| ⬜ | [Course Schedule](https://leetcode.com/problems/course-schedule/) | |
+| ⬜ | [Course Schedule Ii](https://leetcode.com/problems/course-schedule-ii/) | |
+| ⬜ | [Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/) | |
+| ⬜ | [Number Of Connected Components In An Undirected Graph](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/) | |
+| ⬜ | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) | |
+| ⬜ | [Word Ladder](https://leetcode.com/problems/word-ladder/) | |
+
+### Advanced Graphs — 0/6
+
+| | Problem | Difficulty |
+| --- | --- | --- |
+| ⬜ | [Reconstruct Itinerary](https://leetcode.com/problems/reconstruct-itinerary/) | |
+| ⬜ | [Min Cost To Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/) | |
+| ⬜ | [Network Delay Time](https://leetcode.com/problems/network-delay-time/) | |
+| ⬜ | [Swim In Rising Water](https://leetcode.com/problems/swim-in-rising-water/) | |
+| ⬜ | [Alien Dictionary](https://leetcode.com/problems/alien-dictionary/) | |
+| ⬜ | [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | |
+
+### 1-D Dynamic Programming — 0/12
+
+| | Problem | Difficulty |
+| --- | --- | --- |
+| ⬜ | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | |
+| ⬜ | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | |
+| ⬜ | [House Robber](https://leetcode.com/problems/house-robber/) | |
+| ⬜ | [House Robber Ii](https://leetcode.com/problems/house-robber-ii/) | |
+| ⬜ | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | |
+| ⬜ | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | |
+| ⬜ | [Decode Ways](https://leetcode.com/problems/decode-ways/) | |
+| ⬜ | [Coin Change](https://leetcode.com/problems/coin-change/) | |
+| ⬜ | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | |
+| ⬜ | [Word Break](https://leetcode.com/problems/word-break/) | |
+| ⬜ | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | |
+| ⬜ | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | |
+| ⭐ | [188. Best Time to Buy and Sell Stock IV](./13-1D-Dynamic-Programming/0188-best-time-to-buy-and-sell-stock-iv) | Hard |
+
+### 2-D Dynamic Programming — 0/11
+
+| | Problem | Difficulty |
+| --- | --- | --- |
+| ⬜ | [Unique Paths](https://leetcode.com/problems/unique-paths/) | |
+| ⬜ | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | |
+| ⬜ | [Best Time To Buy And Sell Stock With Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | |
+| ⬜ | [Coin Change Ii](https://leetcode.com/problems/coin-change-ii/) | |
+| ⬜ | [Target Sum](https://leetcode.com/problems/target-sum/) | |
+| ⬜ | [Interleaving String](https://leetcode.com/problems/interleaving-string/) | |
+| ⬜ | [Longest Increasing Path In A Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/) | |
+| ⬜ | [Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences/) | |
+| ⬜ | [Edit Distance](https://leetcode.com/problems/edit-distance/) | |
+| ⬜ | [Burst Balloons](https://leetcode.com/problems/burst-balloons/) | |
+| ⬜ | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | |
+
+### Greedy — 0/8
+
+| | Problem | Difficulty |
+| --- | --- | --- |
+| ⬜ | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | |
+| ⬜ | [Jump Game](https://leetcode.com/problems/jump-game/) | |
+| ⬜ | [Jump Game Ii](https://leetcode.com/problems/jump-game-ii/) | |
+| ⬜ | [Gas Station](https://leetcode.com/problems/gas-station/) | |
+| ⬜ | [Hand Of Straights](https://leetcode.com/problems/hand-of-straights/) | |
+| ⬜ | [Merge Triplets To Form Target Triplet](https://leetcode.com/problems/merge-triplets-to-form-target-triplet/) | |
+| ⬜ | [Partition Labels](https://leetcode.com/problems/partition-labels/) | |
+| ⬜ | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | |
+
+### Intervals — 0/6
+
+| | Problem | Difficulty |
+| --- | --- | --- |
+| ⬜ | [Insert Interval](https://leetcode.com/problems/insert-interval/) | |
+| ⬜ | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | |
+| ⬜ | [Non Overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | |
+| ⬜ | [Meeting Rooms](https://leetcode.com/problems/meeting-rooms/) | |
+| ⬜ | [Meeting Rooms Ii](https://leetcode.com/problems/meeting-rooms-ii/) | |
+| ⬜ | [Minimum Interval To Include Each Query](https://leetcode.com/problems/minimum-interval-to-include-each-query/) | |
+
+### Math & Geometry — 0/8
+
+| | Problem | Difficulty |
+| --- | --- | --- |
+| ⬜ | [Rotate Image](https://leetcode.com/problems/rotate-image/) | |
+| ⬜ | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | |
+| ⬜ | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | |
+| ⬜ | [Happy Number](https://leetcode.com/problems/happy-number/) | |
+| ⬜ | [Plus One](https://leetcode.com/problems/plus-one/) | |
+| ⬜ | [Powx N](https://leetcode.com/problems/powx-n/) | |
+| ⬜ | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | |
+| ⬜ | [Detect Squares](https://leetcode.com/problems/detect-squares/) | |
+
+### Bit Manipulation — 0/7
+
+| | Problem | Difficulty |
+| --- | --- | --- |
+| ⬜ | [Single Number](https://leetcode.com/problems/single-number/) | |
+| ⬜ | [Number Of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | |
+| ⬜ | [Counting Bits](https://leetcode.com/problems/counting-bits/) | |
+| ⬜ | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | |
+| ⬜ | [Missing Number](https://leetcode.com/problems/missing-number/) | |
+| ⬜ | [Sum Of Two Integers](https://leetcode.com/problems/sum-of-two-integers/) | |
+| ⬜ | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | |
+| ⭐ | [29. Divide Two Integers](./18-Bit-Manipulation/0029-divide-two-integers) | Medium |
+
+</details>
+
+_Auto-updated on every push._
+<!-- PROGRESS:END -->
+
 # LeetCode Topics
 ## Math
 |  |
 | ------- |
-| [0029-divide-two-integers](https://github.com/saloni1230-png/DSA-Daily/tree/master/0029-divide-two-integers) |
+| [0029-divide-two-integers](https://github.com/saloni1230-png/DSA-Daily/tree/master/18-Bit-Manipulation/0029-divide-two-integers) |
 ## Bit Manipulation
 |  |
 | ------- |
-| [0029-divide-two-integers](https://github.com/saloni1230-png/DSA-Daily/tree/master/0029-divide-two-integers) |
+| [0029-divide-two-integers](https://github.com/saloni1230-png/DSA-Daily/tree/master/18-Bit-Manipulation/0029-divide-two-integers) |
 ## Array
 |  |
 | ------- |
-| [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/saloni1230-png/DSA-Daily/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
+| [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/saloni1230-png/DSA-Daily/tree/master/13-1D-Dynamic-Programming/0188-best-time-to-buy-and-sell-stock-iv) |
 ## Dynamic Programming
 |  |
 | ------- |
-| [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/saloni1230-png/DSA-Daily/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
+| [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/saloni1230-png/DSA-Daily/tree/master/13-1D-Dynamic-Programming/0188-best-time-to-buy-and-sell-stock-iv) |
 <!---LeetCode Topics End-->
