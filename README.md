@@ -5,14 +5,14 @@ A collection of LeetCode questions to ace the coding interview!
 <!-- PROGRESS:START -->
 ## 📊 Progress
 
-**Total solved: 5** &nbsp;|&nbsp; 🟢 Easy 1 &nbsp; 🟡 Medium 2 &nbsp; 🔴 Hard 2
+**Total solved: 6** &nbsp;|&nbsp; 🟢 Easy 1 &nbsp; 🟡 Medium 3 &nbsp; 🔴 Hard 2
 
-**Core sheet: 0/150**
+**Core sheet: 1/150**
 
 | # | Topic | Solved | Progress |
 | --- | --- | --- | --- |
 | 1 | [Arrays & Hashing](./01-Arrays-and-Hashing) | 0/9 | `░░░░░░░░░░` |
-| 2 | [Two Pointers](./02-Two-Pointers) | 0/5 | `░░░░░░░░░░` |
+| 2 | [Two Pointers](./02-Two-Pointers) | 1/5 | `██░░░░░░░░` |
 | 3 | [Sliding Window](./03-Sliding-Window) | 0/6 | `░░░░░░░░░░` |
 | 4 | [Stack](./04-Stack) | 0/7 | `░░░░░░░░░░` |
 | 5 | [Binary Search](./05-Binary-Search) | 0/7 | `░░░░░░░░░░` |
@@ -49,12 +49,12 @@ A collection of LeetCode questions to ace the coding interview!
 | ⬜ | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | |
 | ⬜ | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | |
 
-### Two Pointers — 0/5
+### Two Pointers — 1/5
 
 | | Problem | Difficulty |
 | --- | --- | --- |
 | ⬜ | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | |
-| ⬜ | [Two Sum Ii Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | |
+| ✅ | [167. Two Sum II - Input Array Is Sorted](./02-Two-Pointers/0167-two-sum-ii-input-array-is-sorted) | Medium |
 | ⬜ | [3sum](https://leetcode.com/problems/3sum/) | |
 | ⬜ | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | |
 | ⬜ | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | |
