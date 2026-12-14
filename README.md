@@ -5,9 +5,9 @@ A collection of LeetCode questions to ace the coding interview!
 <!-- PROGRESS:START -->
 ## 📊 Progress
 
-**Total solved: 6** &nbsp;|&nbsp; 🟢 Easy 1 &nbsp; 🟡 Medium 3 &nbsp; 🔴 Hard 2
+**Total solved: 7** &nbsp;|&nbsp; 🟢 Easy 1 &nbsp; 🟡 Medium 4 &nbsp; 🔴 Hard 2
 
-**Core sheet: 1/150**
+**Core sheet: 2/150**
 
 | # | Topic | Solved | Progress |
 | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ A collection of LeetCode questions to ace the coding interview!
 | 3 | [Sliding Window](./03-Sliding-Window) | 0/6 | `░░░░░░░░░░` |
 | 4 | [Stack](./04-Stack) | 0/7 | `░░░░░░░░░░` |
 | 5 | [Binary Search](./05-Binary-Search) | 0/7 | `░░░░░░░░░░` |
-| 6 | [Linked List](./06-Linked-List) | 0/11 | `░░░░░░░░░░` |
+| 6 | [Linked List](./06-Linked-List) | 1/11 | `█░░░░░░░░░` |
 | 7 | [Trees](./07-Trees) | 0/15 | `░░░░░░░░░░` |
 | 8 | [Tries](./08-Tries) | 0/3 | `░░░░░░░░░░` |
 | 9 | [Heap / Priority Queue](./09-Heap-Priority-Queue) | 0/7 | `░░░░░░░░░░` |
@@ -94,7 +94,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ⬜ | [Time Based Key Value Store](https://leetcode.com/problems/time-based-key-value-store/) | |
 | ⬜ | [Median Of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | |
 
-### Linked List — 0/11
+### Linked List — 1/11
 
 | | Problem | Difficulty |
 | --- | --- | --- |
@@ -105,7 +105,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ⬜ | [Remove Nth Node From End Of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | |
 | ⬜ | [Copy List With Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | |
 | ⬜ | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | |
-| ⬜ | [Find The Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | |
+| ✅ | [287. Find the Duplicate Number](./06-Linked-List/0287-find-the-duplicate-number) | Medium |
 | ⬜ | [Lru Cache](https://leetcode.com/problems/lru-cache/) | |
 | ⬜ | [Merge K Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | |
 | ⬜ | [Reverse Nodes In K Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | |
