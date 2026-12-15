@@ -5,7 +5,7 @@ A collection of LeetCode questions to ace the coding interview!
 <!-- PROGRESS:START -->
 ## 📊 Progress
 
-**Total solved: 8** &nbsp;|&nbsp; 🟢 Easy 1 &nbsp; 🟡 Medium 5 &nbsp; 🔴 Hard 2
+**Total solved: 9** &nbsp;|&nbsp; 🟢 Easy 2 &nbsp; 🟡 Medium 5 &nbsp; 🔴 Hard 2
 
 **Core sheet: 3/150**
 
@@ -29,7 +29,7 @@ A collection of LeetCode questions to ace the coding interview!
 | 16 | [Intervals](./16-Intervals) | 0/6 | `░░░░░░░░░░` |
 | 17 | [Math & Geometry](./17-Math-and-Geometry) | 0/8 | `░░░░░░░░░░` |
 | 18 | [Bit Manipulation](./18-Bit-Manipulation) | 0/7 (+1 extra) | `░░░░░░░░░░` |
-| – | [Others](./19-Others) | 3 | |
+| – | [Others](./19-Others) | 4 | |
 
 ✅ solved &nbsp; ⬜ not yet &nbsp; ⭐ extra problem (outside the core sheet)
 
@@ -282,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview!
 | | Problem | Difficulty |
 | --- | --- | --- |
 | ⭐ | [58. Length of Last Word](./19-Others/0058-length-of-last-word) | Easy |
+| ⭐ | [643. Maximum Average Subarray I](./19-Others/0643-maximum-average-subarray-i) | Easy |
 | ⭐ | [93. Restore IP Addresses](./19-Others/0093-restore-ip-addresses) | Medium |
 | ⭐ | [44. Wildcard Matching](./19-Others/0044-wildcard-matching) | Hard |
 
