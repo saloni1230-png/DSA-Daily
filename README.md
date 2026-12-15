@@ -5,13 +5,13 @@ A collection of LeetCode questions to ace the coding interview!
 <!-- PROGRESS:START -->
 ## 📊 Progress
 
-**Total solved: 7** &nbsp;|&nbsp; 🟢 Easy 1 &nbsp; 🟡 Medium 4 &nbsp; 🔴 Hard 2
+**Total solved: 8** &nbsp;|&nbsp; 🟢 Easy 1 &nbsp; 🟡 Medium 5 &nbsp; 🔴 Hard 2
 
-**Core sheet: 2/150**
+**Core sheet: 3/150**
 
 | # | Topic | Solved | Progress |
 | --- | --- | --- | --- |
-| 1 | [Arrays & Hashing](./01-Arrays-and-Hashing) | 0/9 | `░░░░░░░░░░` |
+| 1 | [Arrays & Hashing](./01-Arrays-and-Hashing) | 1/9 | `█░░░░░░░░░` |
 | 2 | [Two Pointers](./02-Two-Pointers) | 1/5 | `██░░░░░░░░` |
 | 3 | [Sliding Window](./03-Sliding-Window) | 0/6 | `░░░░░░░░░░` |
 | 4 | [Stack](./04-Stack) | 0/7 | `░░░░░░░░░░` |
@@ -35,7 +35,7 @@ A collection of LeetCode questions to ace the coding interview!
 
 <details><summary><b>Full sheet</b></summary>
 
-### Arrays & Hashing — 0/9
+### Arrays & Hashing — 1/9
 
 | | Problem | Difficulty |
 | --- | --- | --- |
@@ -47,7 +47,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ⬜ | [Encode And Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) | |
 | ⬜ | [Product Of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | |
 | ⬜ | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | |
-| ⬜ | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | |
+| ✅ | [128. Longest Consecutive Sequence](./01-Arrays-and-Hashing/0128-longest-consecutive-sequence) | Medium |
 
 ### Two Pointers — 1/5
 
