@@ -5,15 +5,15 @@ A collection of LeetCode questions to ace the coding interview!
 <!-- PROGRESS:START -->
 ## 📊 Progress
 
-**Total solved: 9** &nbsp;|&nbsp; 🟢 Easy 2 &nbsp; 🟡 Medium 5 &nbsp; 🔴 Hard 2
+**Total solved: 10** &nbsp;|&nbsp; 🟢 Easy 2 &nbsp; 🟡 Medium 6 &nbsp; 🔴 Hard 2
 
-**Core sheet: 3/150**
+**Core sheet: 4/150**
 
 | # | Topic | Solved | Progress |
 | --- | --- | --- | --- |
 | 1 | [Arrays & Hashing](./01-Arrays-and-Hashing) | 1/9 | `█░░░░░░░░░` |
 | 2 | [Two Pointers](./02-Two-Pointers) | 1/5 | `██░░░░░░░░` |
-| 3 | [Sliding Window](./03-Sliding-Window) | 0/6 | `░░░░░░░░░░` |
+| 3 | [Sliding Window](./03-Sliding-Window) | 1/6 | `██░░░░░░░░` |
 | 4 | [Stack](./04-Stack) | 0/7 | `░░░░░░░░░░` |
 | 5 | [Binary Search](./05-Binary-Search) | 0/7 | `░░░░░░░░░░` |
 | 6 | [Linked List](./06-Linked-List) | 1/11 | `█░░░░░░░░░` |
@@ -59,14 +59,14 @@ A collection of LeetCode questions to ace the coding interview!
 | ⬜ | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | |
 | ⬜ | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | |
 
-### Sliding Window — 0/6
+### Sliding Window — 1/6
 
 | | Problem | Difficulty |
 | --- | --- | --- |
 | ⬜ | [Best Time To Buy And Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | |
 | ⬜ | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | |
 | ⬜ | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | |
-| ⬜ | [Permutation In String](https://leetcode.com/problems/permutation-in-string/) | |
+| ✅ | [567. Permutation in String](./03-Sliding-Window/0567-permutation-in-string) | Medium |
 | ⬜ | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | |
 | ⬜ | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | |
 
