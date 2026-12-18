@@ -5,9 +5,9 @@ A collection of LeetCode questions to ace the coding interview!
 <!-- PROGRESS:START -->
 ## 📊 Progress
 
-**Total solved: 13** &nbsp;|&nbsp; 🟢 Easy 3 &nbsp; 🟡 Medium 8 &nbsp; 🔴 Hard 2
+**Total solved: 14** &nbsp;|&nbsp; 🟢 Easy 3 &nbsp; 🟡 Medium 9 &nbsp; 🔴 Hard 2
 
-**Core sheet: 4/150**
+**Core sheet: 5/150**
 
 | # | Topic | Solved | Progress |
 | --- | --- | --- | --- |
@@ -23,7 +23,7 @@ A collection of LeetCode questions to ace the coding interview!
 | 10 | [Backtracking](./10-Backtracking) | 0/9 | `░░░░░░░░░░` |
 | 11 | [Graphs](./11-Graphs) | 0/13 | `░░░░░░░░░░` |
 | 12 | [Advanced Graphs](./12-Advanced-Graphs) | 0/6 | `░░░░░░░░░░` |
-| 13 | [1-D Dynamic Programming](./13-1D-Dynamic-Programming) | 0/12 (+1 extra) | `░░░░░░░░░░` |
+| 13 | [1-D Dynamic Programming](./13-1D-Dynamic-Programming) | 1/12 (+1 extra) | `█░░░░░░░░░` |
 | 14 | [2-D Dynamic Programming](./14-2D-Dynamic-Programming) | 0/11 | `░░░░░░░░░░` |
 | 15 | [Greedy](./15-Greedy) | 0/8 | `░░░░░░░░░░` |
 | 16 | [Intervals](./16-Intervals) | 0/6 | `░░░░░░░░░░` |
@@ -193,7 +193,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ⬜ | [Alien Dictionary](https://leetcode.com/problems/alien-dictionary/) | |
 | ⬜ | [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | |
 
-### 1-D Dynamic Programming — 0/12
+### 1-D Dynamic Programming — 1/12
 
 | | Problem | Difficulty |
 | --- | --- | --- |
@@ -205,7 +205,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ⬜ | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | |
 | ⬜ | [Decode Ways](https://leetcode.com/problems/decode-ways/) | |
 | ⬜ | [Coin Change](https://leetcode.com/problems/coin-change/) | |
-| ⬜ | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | |
+| ✅ | [152. Maximum Product Subarray](./13-1D-Dynamic-Programming/0152-maximum-product-subarray) | Medium |
 | ⬜ | [Word Break](https://leetcode.com/problems/word-break/) | |
 | ⬜ | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | |
 | ⬜ | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | |
