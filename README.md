@@ -5,9 +5,9 @@ A collection of LeetCode questions to ace the coding interview!
 <!-- PROGRESS:START -->
 ## 📊 Progress
 
-**Total solved: 14** &nbsp;|&nbsp; 🟢 Easy 3 &nbsp; 🟡 Medium 9 &nbsp; 🔴 Hard 2
+**Total solved: 15** &nbsp;|&nbsp; 🟢 Easy 4 &nbsp; 🟡 Medium 9 &nbsp; 🔴 Hard 2
 
-**Core sheet: 5/150**
+**Core sheet: 6/150**
 
 | # | Topic | Solved | Progress |
 | --- | --- | --- | --- |
@@ -28,7 +28,7 @@ A collection of LeetCode questions to ace the coding interview!
 | 15 | [Greedy](./15-Greedy) | 0/8 | `░░░░░░░░░░` |
 | 16 | [Intervals](./16-Intervals) | 0/6 | `░░░░░░░░░░` |
 | 17 | [Math & Geometry](./17-Math-and-Geometry) | 0/8 | `░░░░░░░░░░` |
-| 18 | [Bit Manipulation](./18-Bit-Manipulation) | 0/7 (+1 extra) | `░░░░░░░░░░` |
+| 18 | [Bit Manipulation](./18-Bit-Manipulation) | 1/7 (+1 extra) | `█░░░░░░░░░` |
 | – | [Others](./19-Others) | 7 | |
 
 ✅ solved &nbsp; ⬜ not yet &nbsp; ⭐ extra problem (outside the core sheet)
@@ -264,7 +264,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ⬜ | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | |
 | ⬜ | [Detect Squares](https://leetcode.com/problems/detect-squares/) | |
 
-### Bit Manipulation — 0/7
+### Bit Manipulation — 1/7
 
 | | Problem | Difficulty |
 | --- | --- | --- |
@@ -272,7 +272,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ⬜ | [Number Of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | |
 | ⬜ | [Counting Bits](https://leetcode.com/problems/counting-bits/) | |
 | ⬜ | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | |
-| ⬜ | [Missing Number](https://leetcode.com/problems/missing-number/) | |
+| ✅ | [268. Missing Number](./18-Bit-Manipulation/0268-missing-number) | Easy |
 | ⬜ | [Sum Of Two Integers](https://leetcode.com/problems/sum-of-two-integers/) | |
 | ⬜ | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | |
 | ⭐ | [29. Divide Two Integers](./18-Bit-Manipulation/0029-divide-two-integers) | Medium |
