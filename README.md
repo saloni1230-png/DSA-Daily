@@ -5,7 +5,7 @@ A collection of LeetCode questions to ace the coding interview!
 <!-- PROGRESS:START -->
 ## 📊 Progress
 
-**Total solved: 15** &nbsp;|&nbsp; 🟢 Easy 4 &nbsp; 🟡 Medium 9 &nbsp; 🔴 Hard 2
+**Total solved: 16** &nbsp;|&nbsp; 🟢 Easy 5 &nbsp; 🟡 Medium 9 &nbsp; 🔴 Hard 2
 
 **Core sheet: 6/150**
 
@@ -29,7 +29,7 @@ A collection of LeetCode questions to ace the coding interview!
 | 16 | [Intervals](./16-Intervals) | 0/6 | `░░░░░░░░░░` |
 | 17 | [Math & Geometry](./17-Math-and-Geometry) | 0/8 | `░░░░░░░░░░` |
 | 18 | [Bit Manipulation](./18-Bit-Manipulation) | 1/7 (+1 extra) | `█░░░░░░░░░` |
-| – | [Others](./19-Others) | 7 | |
+| – | [Others](./19-Others) | 8 | |
 
 ✅ solved &nbsp; ⬜ not yet &nbsp; ⭐ extra problem (outside the core sheet)
 
@@ -284,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ⭐ | [58. Length of Last Word](./19-Others/0058-length-of-last-word) | Easy |
 | ⭐ | [643. Maximum Average Subarray I](./19-Others/0643-maximum-average-subarray-i) | Easy |
 | ⭐ | [209. Minimum Size Subarray Sum](./19-Others/0209-minimum-size-subarray-sum) | Medium |
+| ⭐ | [496. Next Greater Element I](./19-Others/0496-next-greater-element-i) | Easy |
 | ⭐ | [303. Range Sum Query - Immutable](./19-Others/0303-range-sum-query-immutable) | Easy |
 | ⭐ | [93. Restore IP Addresses](./19-Others/0093-restore-ip-addresses) | Medium |
 | ⭐ | [560. Subarray Sum Equals K](./19-Others/0560-subarray-sum-equals-k) | Medium |
