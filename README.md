@@ -5,7 +5,7 @@ A collection of LeetCode questions to ace the coding interview!
 <!-- PROGRESS:START -->
 ## 📊 Progress
 
-**Total solved: 16** &nbsp;|&nbsp; 🟢 Easy 5 &nbsp; 🟡 Medium 9 &nbsp; 🔴 Hard 2
+**Total solved: 17** &nbsp;|&nbsp; 🟢 Easy 5 &nbsp; 🟡 Medium 9 &nbsp; 🔴 Hard 3
 
 **Core sheet: 6/150**
 
@@ -29,7 +29,7 @@ A collection of LeetCode questions to ace the coding interview!
 | 16 | [Intervals](./16-Intervals) | 0/6 | `░░░░░░░░░░` |
 | 17 | [Math & Geometry](./17-Math-and-Geometry) | 0/8 | `░░░░░░░░░░` |
 | 18 | [Bit Manipulation](./18-Bit-Manipulation) | 1/7 (+1 extra) | `█░░░░░░░░░` |
-| – | [Others](./19-Others) | 8 | |
+| – | [Others](./19-Others) | 9 | |
 
 ✅ solved &nbsp; ⬜ not yet &nbsp; ⭐ extra problem (outside the core sheet)
 
@@ -287,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ⭐ | [496. Next Greater Element I](./19-Others/0496-next-greater-element-i) | Easy |
 | ⭐ | [303. Range Sum Query - Immutable](./19-Others/0303-range-sum-query-immutable) | Easy |
 | ⭐ | [93. Restore IP Addresses](./19-Others/0093-restore-ip-addresses) | Medium |
+| ⭐ | [892. Shortest Subarray with Sum at Least K](./19-Others/0862-shortest-subarray-with-sum-at-least-k) | Hard |
 | ⭐ | [560. Subarray Sum Equals K](./19-Others/0560-subarray-sum-equals-k) | Medium |
 | ⭐ | [44. Wildcard Matching](./19-Others/0044-wildcard-matching) | Hard |
 
