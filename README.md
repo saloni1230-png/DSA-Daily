@@ -5,7 +5,7 @@ A collection of LeetCode questions to ace the coding interview!
 <!-- PROGRESS:START -->
 ## 📊 Progress
 
-**Total solved: 18** &nbsp;|&nbsp; 🟢 Easy 6 &nbsp; 🟡 Medium 9 &nbsp; 🔴 Hard 3
+**Total solved: 19** &nbsp;|&nbsp; 🟢 Easy 6 &nbsp; 🟡 Medium 10 &nbsp; 🔴 Hard 3
 
 **Core sheet: 6/150**
 
@@ -29,7 +29,7 @@ A collection of LeetCode questions to ace the coding interview!
 | 16 | [Intervals](./16-Intervals) | 0/6 | `░░░░░░░░░░` |
 | 17 | [Math & Geometry](./17-Math-and-Geometry) | 0/8 | `░░░░░░░░░░` |
 | 18 | [Bit Manipulation](./18-Bit-Manipulation) | 1/7 (+1 extra) | `█░░░░░░░░░` |
-| – | [Others](./19-Others) | 10 | |
+| – | [Others](./19-Others) | 11 | |
 
 ✅ solved &nbsp; ⬜ not yet &nbsp; ⭐ extra problem (outside the core sheet)
 
@@ -282,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview!
 | | Problem | Difficulty |
 | --- | --- | --- |
 | ⭐ | [144. Binary Tree Preorder Traversal](./19-Others/0144-binary-tree-preorder-traversal) | Easy |
+| ⭐ | [106. Construct Binary Tree from Inorder and Postorder Traversal](./19-Others/0106-construct-binary-tree-from-inorder-and-postorder-traversal) | Medium |
 | ⭐ | [58. Length of Last Word](./19-Others/0058-length-of-last-word) | Easy |
 | ⭐ | [643. Maximum Average Subarray I](./19-Others/0643-maximum-average-subarray-i) | Easy |
 | ⭐ | [209. Minimum Size Subarray Sum](./19-Others/0209-minimum-size-subarray-sum) | Medium |
