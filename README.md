@@ -5,7 +5,7 @@ A collection of LeetCode questions to ace the coding interview!
 <!-- PROGRESS:START -->
 ## 📊 Progress
 
-**Total solved: 20** &nbsp;|&nbsp; 🟢 Easy 6 &nbsp; 🟡 Medium 11 &nbsp; 🔴 Hard 3
+**Total solved: 21** &nbsp;|&nbsp; 🟢 Easy 6 &nbsp; 🟡 Medium 12 &nbsp; 🔴 Hard 3
 
 **Core sheet: 7/150**
 
@@ -29,7 +29,7 @@ A collection of LeetCode questions to ace the coding interview!
 | 16 | [Intervals](./16-Intervals) | 0/6 | `░░░░░░░░░░` |
 | 17 | [Math & Geometry](./17-Math-and-Geometry) | 0/8 | `░░░░░░░░░░` |
 | 18 | [Bit Manipulation](./18-Bit-Manipulation) | 1/7 (+1 extra) | `█░░░░░░░░░` |
-| – | [Others](./19-Others) | 11 | |
+| – | [Others](./19-Others) | 12 | |
 
 ✅ solved &nbsp; ⬜ not yet &nbsp; ⭐ extra problem (outside the core sheet)
 
@@ -281,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview!
 
 | | Problem | Difficulty |
 | --- | --- | --- |
+| ⭐ | [107. Binary Tree Level Order Traversal II](./19-Others/0107-binary-tree-level-order-traversal-ii) | Medium |
 | ⭐ | [144. Binary Tree Preorder Traversal](./19-Others/0144-binary-tree-preorder-traversal) | Easy |
 | ⭐ | [106. Construct Binary Tree from Inorder and Postorder Traversal](./19-Others/0106-construct-binary-tree-from-inorder-and-postorder-traversal) | Medium |
 | ⭐ | [58. Length of Last Word](./19-Others/0058-length-of-last-word) | Easy |
