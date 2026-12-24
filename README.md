@@ -5,7 +5,7 @@ A collection of LeetCode questions to ace the coding interview!
 <!-- PROGRESS:START -->
 ## 📊 Progress
 
-**Total solved: 22** &nbsp;|&nbsp; 🟢 Easy 7 &nbsp; 🟡 Medium 12 &nbsp; 🔴 Hard 3
+**Total solved: 23** &nbsp;|&nbsp; 🟢 Easy 8 &nbsp; 🟡 Medium 12 &nbsp; 🔴 Hard 3
 
 **Core sheet: 7/150**
 
@@ -29,7 +29,7 @@ A collection of LeetCode questions to ace the coding interview!
 | 16 | [Intervals](./16-Intervals) | 0/6 | `░░░░░░░░░░` |
 | 17 | [Math & Geometry](./17-Math-and-Geometry) | 0/8 | `░░░░░░░░░░` |
 | 18 | [Bit Manipulation](./18-Bit-Manipulation) | 1/7 (+1 extra) | `█░░░░░░░░░` |
-| – | [Others](./19-Others) | 13 | |
+| – | [Others](./19-Others) | 14 | |
 
 ✅ solved &nbsp; ⬜ not yet &nbsp; ⭐ extra problem (outside the core sheet)
 
@@ -284,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ⭐ | [107. Binary Tree Level Order Traversal II](./19-Others/0107-binary-tree-level-order-traversal-ii) | Medium |
 | ⭐ | [144. Binary Tree Preorder Traversal](./19-Others/0144-binary-tree-preorder-traversal) | Easy |
 | ⭐ | [106. Construct Binary Tree from Inorder and Postorder Traversal](./19-Others/0106-construct-binary-tree-from-inorder-and-postorder-traversal) | Medium |
+| ⭐ | [108. Convert Sorted Array to Binary Search Tree](./19-Others/0108-convert-sorted-array-to-binary-search-tree) | Easy |
 | ⭐ | [58. Length of Last Word](./19-Others/0058-length-of-last-word) | Easy |
 | ⭐ | [643. Maximum Average Subarray I](./19-Others/0643-maximum-average-subarray-i) | Easy |
 | ⭐ | [209. Minimum Size Subarray Sum](./19-Others/0209-minimum-size-subarray-sum) | Medium |
