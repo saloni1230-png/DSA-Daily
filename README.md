@@ -5,9 +5,9 @@ A collection of LeetCode questions to ace the coding interview!
 <!-- PROGRESS:START -->
 ## 📊 Progress
 
-**Total solved: 24** &nbsp;|&nbsp; 🟢 Easy 8 &nbsp; 🟡 Medium 13 &nbsp; 🔴 Hard 3
+**Total solved: 25** &nbsp;|&nbsp; 🟢 Easy 9 &nbsp; 🟡 Medium 13 &nbsp; 🔴 Hard 3
 
-**Core sheet: 7/150**
+**Core sheet: 8/150**
 
 | # | Topic | Solved | Progress |
 | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ A collection of LeetCode questions to ace the coding interview!
 | 4 | [Stack](./04-Stack) | 0/7 | `░░░░░░░░░░` |
 | 5 | [Binary Search](./05-Binary-Search) | 0/7 | `░░░░░░░░░░` |
 | 6 | [Linked List](./06-Linked-List) | 1/11 | `█░░░░░░░░░` |
-| 7 | [Trees](./07-Trees) | 0/15 | `░░░░░░░░░░` |
+| 7 | [Trees](./07-Trees) | 1/15 | `█░░░░░░░░░` |
 | 8 | [Tries](./08-Tries) | 0/3 | `░░░░░░░░░░` |
 | 9 | [Heap / Priority Queue](./09-Heap-Priority-Queue) | 0/7 | `░░░░░░░░░░` |
 | 10 | [Backtracking](./10-Backtracking) | 1/9 | `█░░░░░░░░░` |
@@ -110,14 +110,14 @@ A collection of LeetCode questions to ace the coding interview!
 | ⬜ | [Merge K Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | |
 | ⬜ | [Reverse Nodes In K Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | |
 
-### Trees — 0/15
+### Trees — 1/15
 
 | | Problem | Difficulty |
 | --- | --- | --- |
 | ⬜ | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | |
 | ⬜ | [Maximum Depth Of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | |
 | ⬜ | [Diameter Of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | |
-| ⬜ | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | |
+| ✅ | [110. Balanced Binary Tree](./07-Trees/0110-balanced-binary-tree) | Easy |
 | ⬜ | [Same Tree](https://leetcode.com/problems/same-tree/) | |
 | ⬜ | [Subtree Of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/) | |
 | ⬜ | [Lowest Common Ancestor Of A Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | |
