@@ -15,8 +15,6 @@ class Solution {
 
             bucket[freq].add(num);
         }
-
-        // Step 4: Collect top k elements
         int[] result = new int[k];
         int index = 0;
 
