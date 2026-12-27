@@ -5,13 +5,13 @@ A collection of LeetCode questions to ace the coding interview!
 <!-- PROGRESS:START -->
 ## 📊 Progress
 
-**Total solved: 26** &nbsp;|&nbsp; 🟢 Easy 9 &nbsp; 🟡 Medium 14 &nbsp; 🔴 Hard 3
+**Total solved: 27** &nbsp;|&nbsp; 🟢 Easy 9 &nbsp; 🟡 Medium 15 &nbsp; 🔴 Hard 3
 
-**Core sheet: 8/150**
+**Core sheet: 9/150**
 
 | # | Topic | Solved | Progress |
 | --- | --- | --- | --- |
-| 1 | [Arrays & Hashing](./01-Arrays-and-Hashing) | 1/9 | `█░░░░░░░░░` |
+| 1 | [Arrays & Hashing](./01-Arrays-and-Hashing) | 2/9 | `██░░░░░░░░` |
 | 2 | [Two Pointers](./02-Two-Pointers) | 1/5 | `██░░░░░░░░` |
 | 3 | [Sliding Window](./03-Sliding-Window) | 1/6 | `██░░░░░░░░` |
 | 4 | [Stack](./04-Stack) | 0/7 | `░░░░░░░░░░` |
@@ -35,7 +35,7 @@ A collection of LeetCode questions to ace the coding interview!
 
 <details><summary><b>Full sheet</b></summary>
 
-### Arrays & Hashing — 1/9
+### Arrays & Hashing — 2/9
 
 | | Problem | Difficulty |
 | --- | --- | --- |
@@ -43,7 +43,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ⬜ | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | |
 | ⬜ | [Two Sum](https://leetcode.com/problems/two-sum/) | |
 | ⬜ | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | |
-| ⬜ | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | |
+| ✅ | [347. Top K Frequent Elements](./01-Arrays-and-Hashing/0347-top-k-frequent-elements) | Medium |
 | ⬜ | [Encode And Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) | |
 | ⬜ | [Product Of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | |
 | ⬜ | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | |
