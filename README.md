@@ -5,16 +5,16 @@ A collection of LeetCode questions to ace the coding interview!
 <!-- PROGRESS:START -->
 ## 📊 Progress
 
-**Total solved: 29** &nbsp;|&nbsp; 🟢 Easy 9 &nbsp; 🟡 Medium 17 &nbsp; 🔴 Hard 3
+**Total solved: 30** &nbsp;|&nbsp; 🟢 Easy 9 &nbsp; 🟡 Medium 18 &nbsp; 🔴 Hard 3
 
-**Core sheet: 11/150**
+**Core sheet: 12/150**
 
 | # | Topic | Solved | Progress |
 | --- | --- | --- | --- |
 | 1 | [Arrays & Hashing](./01-Arrays-and-Hashing) | 2/9 | `██░░░░░░░░` |
 | 2 | [Two Pointers](./02-Two-Pointers) | 1/5 | `██░░░░░░░░` |
 | 3 | [Sliding Window](./03-Sliding-Window) | 2/6 | `███░░░░░░░` |
-| 4 | [Stack](./04-Stack) | 1/7 | `█░░░░░░░░░` |
+| 4 | [Stack](./04-Stack) | 2/7 | `███░░░░░░░` |
 | 5 | [Binary Search](./05-Binary-Search) | 0/7 | `░░░░░░░░░░` |
 | 6 | [Linked List](./06-Linked-List) | 1/11 | `█░░░░░░░░░` |
 | 7 | [Trees](./07-Trees) | 1/15 | `█░░░░░░░░░` |
@@ -70,7 +70,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ⬜ | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | |
 | ⬜ | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | |
 
-### Stack — 1/7
+### Stack — 2/7
 
 | | Problem | Difficulty |
 | --- | --- | --- |
@@ -79,7 +79,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ✅ | [150. Evaluate Reverse Polish Notation](./04-Stack/0150-evaluate-reverse-polish-notation) | Medium |
 | ⬜ | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | |
 | ⬜ | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | |
-| ⬜ | [Car Fleet](https://leetcode.com/problems/car-fleet/) | |
+| ✅ | [883. Car Fleet](./04-Stack/0853-car-fleet) | Medium |
 | ⬜ | [Largest Rectangle In Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | |
 
 ### Binary Search — 0/7
