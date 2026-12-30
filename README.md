@@ -5,9 +5,9 @@ A collection of LeetCode questions to ace the coding interview!
 <!-- PROGRESS:START -->
 ## 📊 Progress
 
-**Total solved: 30** &nbsp;|&nbsp; 🟢 Easy 9 &nbsp; 🟡 Medium 18 &nbsp; 🔴 Hard 3
+**Total solved: 31** &nbsp;|&nbsp; 🟢 Easy 9 &nbsp; 🟡 Medium 19 &nbsp; 🔴 Hard 3
 
-**Core sheet: 12/150**
+**Core sheet: 13/150**
 
 | # | Topic | Solved | Progress |
 | --- | --- | --- | --- |
@@ -15,7 +15,7 @@ A collection of LeetCode questions to ace the coding interview!
 | 2 | [Two Pointers](./02-Two-Pointers) | 1/5 | `██░░░░░░░░` |
 | 3 | [Sliding Window](./03-Sliding-Window) | 2/6 | `███░░░░░░░` |
 | 4 | [Stack](./04-Stack) | 2/7 | `███░░░░░░░` |
-| 5 | [Binary Search](./05-Binary-Search) | 0/7 | `░░░░░░░░░░` |
+| 5 | [Binary Search](./05-Binary-Search) | 1/7 | `█░░░░░░░░░` |
 | 6 | [Linked List](./06-Linked-List) | 1/11 | `█░░░░░░░░░` |
 | 7 | [Trees](./07-Trees) | 1/15 | `█░░░░░░░░░` |
 | 8 | [Tries](./08-Tries) | 0/3 | `░░░░░░░░░░` |
@@ -82,13 +82,13 @@ A collection of LeetCode questions to ace the coding interview!
 | ✅ | [883. Car Fleet](./04-Stack/0853-car-fleet) | Medium |
 | ⬜ | [Largest Rectangle In Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | |
 
-### Binary Search — 0/7
+### Binary Search — 1/7
 
 | | Problem | Difficulty |
 | --- | --- | --- |
 | ⬜ | [Binary Search](https://leetcode.com/problems/binary-search/) | |
 | ⬜ | [Search A 2d Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | |
-| ⬜ | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | |
+| ✅ | [907. Koko Eating Bananas](./05-Binary-Search/0875-koko-eating-bananas) | Medium |
 | ⬜ | [Find Minimum In Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | |
 | ⬜ | [Search In Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | |
 | ⬜ | [Time Based Key Value Store](https://leetcode.com/problems/time-based-key-value-store/) | |
