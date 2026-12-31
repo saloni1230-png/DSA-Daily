@@ -5,9 +5,9 @@ A collection of LeetCode questions to ace the coding interview!
 <!-- PROGRESS:START -->
 ## 📊 Progress
 
-**Total solved: 32** &nbsp;|&nbsp; 🟢 Easy 9 &nbsp; 🟡 Medium 20 &nbsp; 🔴 Hard 3
+**Total solved: 33** &nbsp;|&nbsp; 🟢 Easy 9 &nbsp; 🟡 Medium 21 &nbsp; 🔴 Hard 3
 
-**Core sheet: 14/150**
+**Core sheet: 15/150**
 
 | # | Topic | Solved | Progress |
 | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ A collection of LeetCode questions to ace the coding interview!
 | 3 | [Sliding Window](./03-Sliding-Window) | 2/6 | `███░░░░░░░` |
 | 4 | [Stack](./04-Stack) | 2/7 | `███░░░░░░░` |
 | 5 | [Binary Search](./05-Binary-Search) | 2/7 | `███░░░░░░░` |
-| 6 | [Linked List](./06-Linked-List) | 1/11 | `█░░░░░░░░░` |
+| 6 | [Linked List](./06-Linked-List) | 2/11 | `██░░░░░░░░` |
 | 7 | [Trees](./07-Trees) | 1/15 | `█░░░░░░░░░` |
 | 8 | [Tries](./08-Tries) | 0/3 | `░░░░░░░░░░` |
 | 9 | [Heap / Priority Queue](./09-Heap-Priority-Queue) | 0/7 | `░░░░░░░░░░` |
@@ -94,14 +94,14 @@ A collection of LeetCode questions to ace the coding interview!
 | ✅ | [1023. Time Based Key-Value Store](./05-Binary-Search/0981-time-based-key-value-store) | Medium |
 | ⬜ | [Median Of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | |
 
-### Linked List — 1/11
+### Linked List — 2/11
 
 | | Problem | Difficulty |
 | --- | --- | --- |
 | ⬜ | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | |
 | ⬜ | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | |
 | ⬜ | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | |
-| ⬜ | [Reorder List](https://leetcode.com/problems/reorder-list/) | |
+| ✅ | [143. Reorder List](./06-Linked-List/0143-reorder-list) | Medium |
 | ⬜ | [Remove Nth Node From End Of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | |
 | ⬜ | [Copy List With Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | |
 | ⬜ | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | |
